@@ -1,3 +1,10 @@
 @import "tailwindcss";
 
+html {
+  font-family: var(--font-geist-sans), sans-serif;
+}
+
+body {
+  min-height: 100vh;
+}
 
